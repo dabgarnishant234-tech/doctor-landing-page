@@ -12,36 +12,65 @@
 </head>
 <body class="font-sans text-gray-800 bg-[#f8fafc] overflow-x-hidden pt-20">
 
-    <!-- Navbar -->
-    <nav class="glass-nav fixed w-full z-50 top-0"><div class="max-w-7xl mx-auto px-4 flex justify-between h-20 items-center"><a href="index.html" class="font-bold text-2xl text-dark">Dr. Jane Doe</a><div class="hidden md:flex space-x-8"><a href="index.html" class="text-gray-600">Home</a><a href="services.html" class="text-gray-600">Services</a><a href="working.html" class="text-primary font-bold">Patient Journey</a></div></div></nav>
+    <!-- Navbar with Mobile Menu Added -->
+    <nav class="glass-nav fixed w-full z-50 top-0 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <a href="index.html" class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white shadow-lg"><i class="fa-solid fa-staff-snake text-xl"></i></div>
+                    <span class="font-bold text-2xl text-dark">Dr. Jane Doe</span>
+                </a>
+                
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-600 hover:text-primary font-medium transition">Home</a>
+                    <a href="services.html" class="text-gray-600 hover:text-primary font-medium transition">Services</a>
+                    <a href="working.html" class="text-primary font-bold">Patient Journey</a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-dark hover:text-primary focus:outline-none transition">
+                        <i class="fa-solid fa-bars text-3xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden glass-nav border-t border-white/40 absolute w-full shadow-2xl">
+            <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col">
+                <a href="index.html" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-white/50">Home</a>
+                <a href="services.html" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-white/50">Services</a>
+                <a href="working.html" class="block px-3 py-3 rounded-md text-base font-bold text-primary hover:bg-white/50">Patient Journey</a>
+            </div>
+        </div>
+    </nav>
 
     <!-- Header -->
-    <section class="py-24 text-center reveal-3d bg-white shadow-sm border-b border-gray-100">
+    <section class="py-24 text-center reveal-3d bg-white shadow-sm border-b border-gray-100 px-4">
         <h1 class="text-5xl lg:text-6xl font-extrabold text-dark mb-4">Your Pathway to Healing</h1>
         <p class="text-xl text-gray-500 max-w-2xl mx-auto">We believe in complete transparency. Here is exactly what happens from the moment you walk through our doors.</p>
     </section>
 
     <!-- Detailed Visual Timeline -->
     <section class="max-w-6xl mx-auto px-4 py-24 relative">
-        <div class="absolute left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-primary/10 via-primary to-primary/10 -translate-x-1/2 rounded-full"></div>
+        <div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-primary/10 via-primary to-primary/10 md:-translate-x-1/2 rounded-full"></div>
 
         <!-- Step 1 -->
-        <div class="relative flex flex-col md:flex-row items-center justify-between mb-24 w-full reveal-3d delay-100">
-            <div class="md:w-5/12 text-right pr-8 flex flex-col items-end">
+        <div class="relative flex flex-col md:flex-row items-center justify-between mb-24 w-full reveal-3d delay-100 pl-12 md:pl-0">
+            <div class="md:w-5/12 text-left md:text-right pr-0 md:pr-8 flex flex-col items-start md:items-end">
                 <span class="text-primary font-bold text-lg mb-2">Phase 1</span>
                 <h3 class="text-3xl font-bold text-dark mb-4">Comprehensive Intake</h3>
                 <p class="text-gray-600 text-lg mb-6">Before you even sit in the chair, our dedicated nursing staff reviews your complete medical history. We discuss your symptoms, lifestyle, and ultimate health goals.</p>
                 <img src="https://images.unsplash.com/photo-1576091160550-2173ff9e5ee5?w=400&q=80" alt="Consult" class="rounded-2xl shadow-lg h-48 w-full object-cover">
             </div>
-            <div class="absolute left-1/2 -translate-x-1/2 w-16 h-16 rounded-full bg-white flex items-center justify-center text-primary border-4 border-primary shadow-xl z-10 hover:scale-110 transition-transform text-2xl">1</div>
-            <div class="md:w-5/12 pl-8"></div>
+            <div class="absolute left-0 md:left-1/2 md:-translate-x-1/2 w-10 h-10 md:w-16 md:h-16 rounded-full bg-white flex items-center justify-center text-primary border-4 border-primary shadow-xl z-10 hover:scale-110 transition-transform text-xl md:text-2xl font-bold">1</div>
+            <div class="md:w-5/12 pl-8 hidden md:block"></div>
         </div>
 
         <!-- Step 2 -->
-        <div class="relative flex flex-col md:flex-row items-center justify-between mb-24 w-full reveal-3d delay-200">
-            <div class="md:w-5/12 pr-8"></div>
-            <div class="absolute left-1/2 -translate-x-1/2 w-16 h-16 rounded-full bg-white flex items-center justify-center text-primary border-4 border-primary shadow-xl z-10 hover:scale-110 transition-transform text-2xl">2</div>
-            <div class="md:w-5/12 pl-8 text-left flex flex-col items-start">
+        <div class="relative flex flex-col md:flex-row items-center justify-between mb-24 w-full reveal-3d delay-200 pl-12 md:pl-0">
+            <div class="md:w-5/12 pr-8 hidden md:block"></div>
+            <div class="absolute left-0 md:left-1/2 md:-translate-x-1/2 w-10 h-10 md:w-16 md:h-16 rounded-full bg-white flex items-center justify-center text-primary border-4 border-primary shadow-xl z-10 hover:scale-110 transition-transform text-xl md:text-2xl font-bold">2</div>
+            <div class="md:w-5/12 pl-0 md:pl-8 text-left flex flex-col items-start">
                 <span class="text-primary font-bold text-lg mb-2">Phase 2</span>
                 <h3 class="text-3xl font-bold text-dark mb-4">Precision Diagnostics</h3>
                 <p class="text-gray-600 text-lg mb-6">We don't guess. You are immediately routed to our in-house imaging center. Whether it's a 3T MRI, CT scan, or deep blood panel, we get the exact data needed.</p>
@@ -50,22 +79,22 @@
         </div>
 
         <!-- Step 3 -->
-        <div class="relative flex flex-col md:flex-row items-center justify-between mb-24 w-full reveal-3d delay-300">
-            <div class="md:w-5/12 text-right pr-8 flex flex-col items-end">
+        <div class="relative flex flex-col md:flex-row items-center justify-between mb-24 w-full reveal-3d delay-300 pl-12 md:pl-0">
+            <div class="md:w-5/12 text-left md:text-right pr-0 md:pr-8 flex flex-col items-start md:items-end">
                 <span class="text-primary font-bold text-lg mb-2">Phase 3</span>
                 <h3 class="text-3xl font-bold text-dark mb-4">Treatment Strategy</h3>
                 <p class="text-gray-600 text-lg mb-6">Dr. Doe sits with you to review the imaging. Together, using 3D models on the screen, you will explore conservative treatments or minimally invasive surgical options.</p>
                 <img src="https://images.unsplash.com/photo-1584982751601-97d8cb0f6669?w=400&q=80" alt="Strategy" class="rounded-2xl shadow-lg h-48 w-full object-cover">
             </div>
-            <div class="absolute left-1/2 -translate-x-1/2 w-16 h-16 rounded-full bg-white flex items-center justify-center text-primary border-4 border-primary shadow-xl z-10 hover:scale-110 transition-transform text-2xl">3</div>
-            <div class="md:w-5/12 pl-8"></div>
+            <div class="absolute left-0 md:left-1/2 md:-translate-x-1/2 w-10 h-10 md:w-16 md:h-16 rounded-full bg-white flex items-center justify-center text-primary border-4 border-primary shadow-xl z-10 hover:scale-110 transition-transform text-xl md:text-2xl font-bold">3</div>
+            <div class="md:w-5/12 pl-8 hidden md:block"></div>
         </div>
         
         <!-- Step 4 -->
-         <div class="relative flex flex-col md:flex-row items-center justify-between w-full reveal-3d delay-100">
-            <div class="md:w-5/12 pr-8"></div>
-            <div class="absolute left-1/2 -translate-x-1/2 w-16 h-16 rounded-full bg-primary flex items-center justify-center text-white border-4 border-primary shadow-[0_0_30px_rgba(14,165,233,0.5)] z-10 hover:scale-110 transition-transform text-2xl"><i class="fa-solid fa-check"></i></div>
-            <div class="md:w-5/12 pl-8 text-left flex flex-col items-start">
+         <div class="relative flex flex-col md:flex-row items-center justify-between w-full reveal-3d delay-100 pl-12 md:pl-0">
+            <div class="md:w-5/12 pr-8 hidden md:block"></div>
+            <div class="absolute left-0 md:left-1/2 md:-translate-x-1/2 w-10 h-10 md:w-16 md:h-16 rounded-full bg-primary flex items-center justify-center text-white border-4 border-primary shadow-[0_0_30px_rgba(14,165,233,0.5)] z-10 hover:scale-110 transition-transform text-xl md:text-2xl"><i class="fa-solid fa-check"></i></div>
+            <div class="md:w-5/12 pl-0 md:pl-8 text-left flex flex-col items-start">
                 <span class="text-primary font-bold text-lg mb-2">Phase 4</span>
                 <h3 class="text-3xl font-bold text-dark mb-4">Rehabilitation & Care</h3>
                 <p class="text-gray-600 text-lg mb-6">Post-procedure, you will recover in our private luxury suites. Our physical therapy team begins your rapid-recovery protocol the very next day.</p>

@@ -14,18 +14,39 @@
 </head>
 <body class="font-sans text-gray-800 bg-[#f8fafc] overflow-x-hidden pt-20">
 
-    <!-- Navbar -->
+    <!-- Navbar with Mobile Menu Added -->
     <nav class="glass-nav fixed w-full z-50 top-0 transition-all duration-300">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between h-20 items-center">
-            <a href="index.html" class="flex items-center gap-3">
-                <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white shadow-lg"><i class="fa-solid fa-staff-snake text-xl"></i></div>
-                <span class="font-bold text-2xl text-dark">Dr. Jane Doe</span>
-            </a>
-            <div class="hidden md:flex space-x-8 items-center">
-                <a href="index.html" class="text-primary font-semibold">Home</a>
-                <a href="services.html" class="text-gray-600 hover:text-primary font-medium transition">Services</a>
-                <a href="working.html" class="text-gray-600 hover:text-primary font-medium transition">Patient Journey</a>
-                <a href="#contact" class="bg-dark text-white px-6 py-2.5 rounded-full font-semibold hover:bg-primary transition shadow-lg">Book Consult</a>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <a href="index.html" class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white shadow-lg"><i class="fa-solid fa-staff-snake text-xl"></i></div>
+                    <span class="font-bold text-2xl text-dark">Dr. Jane Doe</span>
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-primary font-semibold">Home</a>
+                    <a href="services.html" class="text-gray-600 hover:text-primary font-medium transition">Services</a>
+                    <a href="working.html" class="text-gray-600 hover:text-primary font-medium transition">Patient Journey</a>
+                    <a href="#contact" class="bg-dark text-white px-6 py-2.5 rounded-full font-semibold hover:bg-primary transition shadow-lg">Book Consult</a>
+                </div>
+
+                <!-- Mobile Menu Button (Hamburger) -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-dark hover:text-primary focus:outline-none transition">
+                        <i class="fa-solid fa-bars text-3xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden glass-nav border-t border-white/40 absolute w-full shadow-2xl">
+            <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col">
+                <a href="index.html" class="block px-3 py-3 rounded-md text-base font-bold text-primary hover:bg-white/50">Home</a>
+                <a href="services.html" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-white/50">Services</a>
+                <a href="working.html" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-white/50">Patient Journey</a>
+                <a href="#contact" class="block w-full text-center mt-4 bg-primary text-white px-6 py-3 rounded-xl font-semibold hover:bg-secondary transition shadow-md">Book Consult</a>
             </div>
         </div>
     </nav>
@@ -150,7 +171,6 @@
                 </div>
                 <p class="max-w-sm mb-6">Pioneering minimally invasive techniques and compassionate care to deliver unparalleled patient outcomes.</p>
                 
-                <!-- Social Media Links -->
                 <div class="flex gap-4">
                     <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition cursor-pointer"><i class="fa-brands fa-facebook-f"></i></a>
                     <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition cursor-pointer"><i class="fa-brands fa-twitter"></i></a>
@@ -159,7 +179,6 @@
                 </div>
             </div>
             
-            <!-- Quick Links -->
             <div>
                 <h4 class="text-white font-bold mb-4">Quick Links</h4>
                 <ul class="space-y-2">
@@ -170,7 +189,6 @@
                 </ul>
             </div>
             
-            <!-- Legal Links -->
             <div>
                 <h4 class="text-white font-bold mb-4">Legal</h4>
                 <ul class="space-y-2">
