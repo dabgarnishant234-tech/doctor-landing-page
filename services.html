@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Dr. Jane Doe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = { theme: { extend: { fontFamily: { sans: ['Outfit', 'sans-serif'] }, colors: { primary: '#0ea5e9', dark: '#0f172a' } } } }
+    </script>
+</head>
+<body class="font-sans text-gray-800 bg-[#f8fafc] overflow-x-hidden pt-20">
+
+    <!-- Navbar -->
+    <nav class="glass-nav fixed w-full z-50 top-0">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between h-20 items-center">
+            <a href="index.html" class="font-bold text-2xl text-dark">Dr. Jane Doe</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-600">Home</a>
+                <a href="services.html" class="text-primary font-bold">Services</a>
+                <a href="working.html" class="text-gray-600">Patient Journey</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Services Header -->
+    <section class="py-24 text-center reveal-3d relative">
+        <h1 class="text-5xl lg:text-6xl font-extrabold text-dark mb-6">Clinical Expertise & Surgeries</h1>
+        <p class="text-xl text-gray-500 max-w-3xl mx-auto">Click 'Learn More' on any service to see our advanced technological approach, detailed procedures, and visual facility insights.</p>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="pb-24 max-w-7xl mx-auto px-4">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <div class="tilt-card bg-white p-8 rounded-3xl shadow-lg border border-gray-100 reveal-3d flex flex-col h-full">
+                <div class="w-16 h-16 bg-blue-50 text-primary rounded-2xl flex items-center justify-center text-3xl mb-6"><i class="fa-solid fa-robot"></i></div>
+                <h3 class="text-2xl font-bold text-dark mb-3">Robotic Surgery</h3>
+                <p class="text-gray-600 mb-8 flex-grow">Da Vinci surgical system for unparalleled precision and faster recovery.</p>
+                <button class="learn-more-btn text-white bg-primary py-3 px-6 rounded-xl font-bold w-full hover:bg-dark transition"
+                    data-title="Robotic-Assisted Surgery"
+                    data-img="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80"
+                    data-details="<p class='mb-4'>Our clinic utilizes the <strong>latest Da Vinci Surgical System</strong>. This allows Dr. Doe to perform complex procedures through incisions smaller than a dime.</p><ul class='list-disc pl-5 space-y-2 text-gray-600'><li>3D High-Definition Vision System</li><li>Tiny instruments that bend and rotate far greater than the human hand</li><li>Significantly less pain and blood loss</li><li>Shorter hospital stays and faster return to daily activities</li></ul>">
+                    Learn More
+                </button>
+            </div>
+
+            <div class="tilt-card bg-white p-8 rounded-3xl shadow-lg border border-gray-100 reveal-3d delay-100 flex flex-col h-full">
+                <div class="w-16 h-16 bg-blue-50 text-primary rounded-2xl flex items-center justify-center text-3xl mb-6"><i class="fa-solid fa-heart-pulse"></i></div>
+                <h3 class="text-2xl font-bold text-dark mb-3">Cardiology Scans</h3>
+                <p class="text-gray-600 mb-8 flex-grow">Advanced EKG and 3D echocardiography for heart health.</p>
+                <button class="learn-more-btn text-white bg-primary py-3 px-6 rounded-xl font-bold w-full hover:bg-dark transition"
+                    data-title="Advanced Cardiac Imaging"
+                    data-img="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80"
+                    data-details="<p class='mb-4'>We offer comprehensive, non-invasive imaging to diagnose and manage heart conditions.</p><p class='text-gray-600'>Includes Treadmill Stress Tests, Holter Monitoring, and Doppler Ultrasounds. Early detection using our ultra-high-resolution scanners can prevent serious cardiac events before they happen.</p>">
+                    Learn More
+                </button>
+            </div>
+
+            <div class="tilt-card bg-white p-8 rounded-3xl shadow-lg border border-gray-100 reveal-3d delay-200 flex flex-col h-full">
+                <div class="w-16 h-16 bg-blue-50 text-primary rounded-2xl flex items-center justify-center text-3xl mb-6"><i class="fa-solid fa-bone"></i></div>
+                <h3 class="text-2xl font-bold text-dark mb-3">Orthopedics</h3>
+                <p class="text-gray-600 mb-8 flex-grow">Joint replacement and sports injury reconstruction.</p>
+                <button class="learn-more-btn text-white bg-primary py-3 px-6 rounded-xl font-bold w-full hover:bg-dark transition"
+                    data-title="Orthopedic Reconstruction"
+                    data-img="https://images.unsplash.com/photo-1583324113626-70df0f4deaab?w=800&q=80"
+                    data-details="<p class='mb-4'>From ACL tears to total hip replacements, our orthopedic division gets you moving again.</p><p class='text-gray-600'>We use biocompatible titanium implants and rapid-recovery physical therapy protocols so you can leave the hospital in days, not weeks.</p>">
+                    Learn More
+                </button>
+            </div>
+
+            <div class="tilt-card bg-white p-8 rounded-3xl shadow-lg border border-gray-100 reveal-3d flex flex-col h-full">
+                <div class="w-16 h-16 bg-blue-50 text-primary rounded-2xl flex items-center justify-center text-3xl mb-6"><i class="fa-solid fa-microscope"></i></div>
+                <h3 class="text-2xl font-bold text-dark mb-3">Lab Diagnostics</h3>
+                <p class="text-gray-600 mb-8 flex-grow">In-house blood panels and pathology reports in under 24 hours.</p>
+                <button class="learn-more-btn text-white bg-primary py-3 px-6 rounded-xl font-bold w-full hover:bg-dark transition"
+                    data-title="In-House Pathology Lab"
+                    data-img="https://images.unsplash.com/photo-1579154204601-01588f351e67?w=800&q=80"
+                    data-details="<p class='mb-4'>Waiting for results causes anxiety. Our state-of-the-art on-site laboratory processes bloodwork, biopsies, and cultures rapidly.</p><p class='text-gray-600'>This means your doctor has your results faster, leading to immediate, data-driven treatment plans.</p>">
+                    Learn More
+                </button>
+            </div>
+
+             <div class="tilt-card bg-white p-8 rounded-3xl shadow-lg border border-gray-100 reveal-3d delay-100 flex flex-col h-full">
+                <div class="w-16 h-16 bg-blue-50 text-primary rounded-2xl flex items-center justify-center text-3xl mb-6"><i class="fa-solid fa-brain"></i></div>
+                <h3 class="text-2xl font-bold text-dark mb-3">Neurology</h3>
+                <p class="text-gray-600 mb-8 flex-grow">Advanced brain and spine diagnostics using high-tesla MRI.</p>
+                <button class="learn-more-btn text-white bg-primary py-3 px-6 rounded-xl font-bold w-full hover:bg-dark transition"
+                    data-title="Neurological Screening"
+                    data-img="https://images.unsplash.com/photo-1559757175-5700dde675bc?w=800&q=80"
+                    data-details="<p class='mb-4'>We offer comprehensive care for disorders of the nervous system.</p><p class='text-gray-600'>Featuring a 3T MRI machine that provides unprecedented detail of the brain and spine, helping us treat migraines, neuropathy, and spinal compression with exact precision.</p>">
+                    Learn More
+                </button>
+            </div>
+
+             <div class="tilt-card bg-white p-8 rounded-3xl shadow-lg border border-gray-100 reveal-3d delay-200 flex flex-col h-full">
+                <div class="w-16 h-16 bg-blue-50 text-primary rounded-2xl flex items-center justify-center text-3xl mb-6"><i class="fa-solid fa-person-pregnant"></i></div>
+                <h3 class="text-2xl font-bold text-dark mb-3">Maternity & Women's Health</h3>
+                <p class="text-gray-600 mb-8 flex-grow">Comprehensive care from prenatal planning to delivery and beyond.</p>
+                <button class="learn-more-btn text-white bg-primary py-3 px-6 rounded-xl font-bold w-full hover:bg-dark transition"
+                    data-title="Women's Health Division"
+                    data-img="https://images.unsplash.com/photo-1531983412531-1f49a365ffed?w=800&q=80"
+                    data-details="<p class='mb-4'>Dedicated entirely to the wellness of women.</p><p class='text-gray-600'>We offer 4D ultrasounds, luxury birthing suites, pelvic floor therapy, and minimally invasive gynecological surgeries to ensure maximum comfort and health.</p>">
+                    Learn More
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- THE DYNAMIC GLASS MODAL -->
+    <div id="service-modal" class="fixed inset-0 z-[100] flex items-center justify-center bg-dark/60 backdrop-blur-sm invisible opacity-0">
+        <div class="modal-content glass-modal w-full max-w-4xl mx-4 rounded-3xl overflow-hidden relative flex flex-col md:flex-row">
+            <!-- Close Button -->
+            <button class="close-modal absolute top-4 right-4 z-10 w-10 h-10 bg-white/20 backdrop-blur text-dark rounded-full flex items-center justify-center hover:bg-red-500 hover:text-white transition shadow-lg">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            
+            <!-- Modal Image -->
+            <div class="md:w-1/2 h-64 md:h-auto relative">
+                <img id="modal-img" src="" alt="Service Image" class="w-full h-full object-cover">
+            </div>
+            
+            <!-- Modal Content -->
+            <div class="md:w-1/2 p-8 md:p-12 flex flex-col justify-center bg-white/90">
+                <span class="text-primary font-bold tracking-wider uppercase text-sm mb-2">Service Details</span>
+                <h2 id="modal-title" class="text-3xl font-extrabold text-dark mb-6">Title</h2>
+                <div id="modal-desc" class="text-gray-600 mb-8 text-lg leading-relaxed">
+                    <!-- Dynamic Content goes here -->
+                </div>
+                <!-- Redirects directly to index.html#contact -->
+                <a href="index.html#contact" class="bg-dark text-white text-center py-4 rounded-xl font-bold hover:bg-primary transition shadow-lg w-full">
+                    Consult About This Service
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Jane Doe | Advanced Healthcare</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = { theme: { extend: { fontFamily: { sans: ['Outfit', 'sans-serif'] }, colors: { primary: '#0ea5e9', secondary: '#0284c7', dark: '#0f172a' } } } }
+    </script>
+</head>
+<body class="font-sans text-gray-800 bg-[#f8fafc] overflow-x-hidden pt-20">
+
+    <!-- Navbar -->
+    <nav class="glass-nav fixed w-full z-50 top-0 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between h-20 items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white shadow-lg"><i class="fa-solid fa-staff-snake text-xl"></i></div>
+                <span class="font-bold text-2xl text-dark">Dr. Jane Doe</span>
+            </a>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="index.html" class="text-primary font-semibold">Home</a>
+                <a href="services.html" class="text-gray-600 hover:text-primary font-medium transition">Services</a>
+                <a href="working.html" class="text-gray-600 hover:text-primary font-medium transition">Patient Journey</a>
+                <a href="#contact" class="bg-dark text-white px-6 py-2.5 rounded-full font-semibold hover:bg-primary transition shadow-lg">Book Consult</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-20 pb-20 lg:pt-32 lg:pb-32 overflow-hidden">
+        <div class="absolute top-0 right-0 w-[800px] h-[800px] bg-primary/10 rounded-full blur-[100px] -z-10 translate-x-1/3"></div>
+        <div class="max-w-7xl mx-auto px-4 flex flex-col-reverse lg:flex-row items-center gap-16">
+            <div class="lg:w-1/2 reveal-3d delay-100">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary font-semibold text-sm mb-6 border border-primary/20">Accepting New Patients</div>
+                <h1 class="text-5xl lg:text-7xl font-extrabold text-dark leading-[1.1] mb-6">Precision Medicine.<br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-800">Human Connection.</span></h1>
+                <p class="text-xl text-gray-600 mb-8 max-w-lg">Board-certified surgical excellence paired with advanced diagnostic technology to accelerate your healing.</p>
+                <a href="services.html" class="bg-primary text-white px-8 py-4 rounded-xl font-bold hover:bg-secondary inline-flex items-center gap-2 shadow-lg hover:-translate-y-1 transition">Explore Services <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="lg:w-1/2 relative reveal-3d delay-200">
+                <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=800&q=80" alt="Doctor" class="rounded-3xl shadow-2xl image-float border-8 border-white object-cover h-[500px] w-full">
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Visual Section -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col lg:flex-row items-center gap-16">
+            <div class="lg:w-1/2 grid grid-cols-2 gap-4 reveal-3d">
+                <img src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?w=500&q=80" alt="Technology" class="rounded-2xl h-64 object-cover w-full shadow-lg translate-y-8">
+                <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=500&q=80" alt="Hospital" class="rounded-2xl h-64 object-cover w-full shadow-lg">
+            </div>
+            <div class="lg:w-1/2 reveal-3d delay-200">
+                <h2 class="text-4xl font-bold text-dark mb-6">A Legacy of Medical Excellence</h2>
+                <p class="text-lg text-gray-600 mb-8">Dr. Doe's clinic brings together the brightest minds in medicine and the latest advancements in medical technology to provide care that is safe, fast, and effective.</p>
+                <div class="grid grid-cols-2 gap-8">
+                    <div><h3 class="text-4xl font-extrabold text-primary mb-2">15+</h3><p class="text-gray-600 font-medium">Years of Experience</p></div>
+                    <div><h3 class="text-4xl font-extrabold text-primary mb-2">10k+</h3><p class="text-gray-600 font-medium">Successful Surgeries</p></div>
+                    <div><h3 class="text-4xl font-extrabold text-primary mb-2">100%</h3><p class="text-gray-600 font-medium">Board Certified</p></div>
+                    <div><h3 class="text-4xl font-extrabold text-primary mb-2">24/7</h3><p class="text-gray-600 font-medium">Post-Op Support</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patient Testimonials -->
+    <section class="py-24 bg-blue-50 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16 reveal-3d">
+                <h2 class="text-4xl lg:text-5xl font-bold text-dark mb-4">Patient Experiences</h2>
+                <p class="text-xl text-gray-600">Real stories from people who regained their health.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="tilt-card bg-white p-8 rounded-3xl shadow-lg border border-gray-100 reveal-3d delay-100">
+                    <div class="text-primary text-4xl mb-4 opacity-50"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="text-gray-600 mb-6 italic">"Dr. Doe's robotic surgery changed my life. I was terrified of the procedure, but I was walking the next day. The facility is like a 5-star hotel!"</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Sarah" class="w-12 h-12 rounded-full object-cover">
+                        <div><h4 class="font-bold text-dark">Sarah Jenkins</h4><p class="text-sm text-gray-500">Orthopedic Patient</p></div>
+                    </div>
+                </div>
+                <div class="tilt-card bg-white p-8 rounded-3xl shadow-lg border border-gray-100 reveal-3d delay-200">
+                    <div class="text-primary text-4xl mb-4 opacity-50"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="text-gray-600 mb-6 italic">"The diagnostic speed here is unmatched. They found an issue two other clinics missed, and the treatment plan was explained perfectly."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Michael" class="w-12 h-12 rounded-full object-cover">
+                        <div><h4 class="font-bold text-dark">Michael T.</h4><p class="text-sm text-gray-500">Cardiology Patient</p></div>
+                    </div>
+                </div>
+                <div class="tilt-card bg-white p-8 rounded-3xl shadow-lg border border-gray-100 reveal-3d delay-300">
+                    <div class="text-primary text-4xl mb-4 opacity-50"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="text-gray-600 mb-6 italic">"From the first consultation to my final rehab session, the level of empathy and professionalism was astounding. Highly recommended."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80" alt="Emma" class="w-12 h-12 rounded-full object-cover">
+                        <div><h4 class="font-bold text-dark">Emma W.</h4><p class="text-sm text-gray-500">General Surgery</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comprehensive Contact Section -->
+    <section id="contact" class="py-24 bg-dark text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjIiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4wNSkiLz48L3N2Zz4=')]"></div>
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="text-center mb-16 reveal-3d">
+                <h2 class="text-4xl lg:text-5xl font-bold mb-4">Visit The Clinic</h2>
+                <p class="text-gray-400 text-lg">State-of-the-art facilities located in the heart of the medical district.</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- 3D Interactive Contact Cards -->
+                <div class="tilt-card bg-white/5 border border-white/10 p-8 rounded-2xl backdrop-blur-sm text-center reveal-3d delay-100">
+                    <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center text-primary text-2xl mx-auto mb-6">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Location</h3>
+                    <p class="text-gray-400">123 Advanced Medical Way<br>Suite 400, New York, NY</p>
+                </div>
+
+                <div class="tilt-card bg-white/5 border border-white/10 p-8 rounded-2xl backdrop-blur-sm text-center reveal-3d delay-200">
+                    <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center text-primary text-2xl mx-auto mb-6">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Contact</h3>
+                    <p class="text-gray-400">+1 (555) 890-1234<br>emergencies@drdoe.com</p>
+                </div>
+
+                <div class="tilt-card bg-white/5 border border-white/10 p-8 rounded-2xl backdrop-blur-sm text-center reveal-3d delay-300">
+                    <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center text-primary text-2xl mx-auto mb-6">
+                        <i class="fa-regular fa-clock"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Hours</h3>
+                    <p class="text-gray-400">Mon-Fri: 8:00 AM - 6:00 PM<br>Sat-Sun: Closed (On-Call)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#0b1120] text-gray-400 py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-8 mb-8">
+            <div class="md:col-span-2">
+                <div class="flex items-center gap-2 mb-4">
+                    <i class="fa-solid fa-staff-snake text-primary text-2xl"></i>
+                    <span class="font-bold text-xl text-white">Dr. Jane Doe</span>
+                </div>
+                <p class="max-w-sm mb-6">Pioneering minimally invasive techniques and compassionate care to deliver unparalleled patient outcomes.</p>
+                
+                <!-- Social Media Links -->
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition cursor-pointer"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition cursor-pointer"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition cursor-pointer"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition cursor-pointer"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <!-- Quick Links -->
+            <div>
+                <h4 class="text-white font-bold mb-4">Quick Links</h4>
+                <ul class="space-y-2">
+                    <li><a href="index.html" class="hover:text-primary transition">Home</a></li>
+                    <li><a href="services.html" class="hover:text-primary transition">All Services</a></li>
+                    <li><a href="working.html" class="hover:text-primary transition">Patient Journey</a></li>
+                    <li><a href="#contact" class="hover:text-primary transition">Book Appointment</a></li>
+                </ul>
+            </div>
+            
+            <!-- Legal Links -->
+            <div>
+                <h4 class="text-white font-bold mb-4">Legal</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-primary transition">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-primary transition">HIPAA Compliance</a></li>
+                    <li><a href="#" class="hover:text-primary transition">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 text-center border-t border-white/10 pt-8 text-sm">
+            <p>&copy; 2026 Dr. Jane Doe Medical Practice. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
